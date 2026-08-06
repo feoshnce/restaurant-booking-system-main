@@ -1,0 +1,23 @@
+ Connected to MySQL database.
+
+--- Calling GetMaxQuantity() ---
+C:\Users\x1ani\Downloads\Little Lemon Booking System\restaurant-booking-system-main\python\db_connector.py:40: DeprecationWarning: Call to deprecated function stored_results. Reason: The property counterpart 'stored_results' will be added in a future release, and this method will be removed.
+  for result in cursor.stored_results():
+(3,)
+
+--- Calling AddBooking(2026-09-10, 14, 1, 2) ---
+(10,)
+
+New BookingID captured: 10
+
+--- Calling UpdateBooking(10, 2026-09-15, 20) ---
+
+--- Calling ManageBooking(2026-10-01, 5, 1, 2) ---
+('Booking confirmed for table 5 on 2026-10-01',)
+
+--- Calling ManageBooking(2026-10-01, 5, 1, 2) ---
+('Table 5 is already booked on 2026-10-01',)
+
+--- Calling CancelBooking(10) ---
+
+✅ All procedures executed. Connection closed.
